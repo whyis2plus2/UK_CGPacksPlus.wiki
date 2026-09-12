@@ -1,5 +1,6 @@
 ## Basic Info
-Pattern packs are configured via the `cgpack.json` file inside the pack's folder.
+Pattern packs are configured via the `cgpack.json` file inside the pack's folder. <br>
+This file is optional, if it's missing, one will be created with all default fields.
 
 The fields in this JSON file handle all the additional features added to the pattern pack. <br>
 All of them are optional, and if left blank, the mod will automatically handle it. <br>
