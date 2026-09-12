@@ -16,9 +16,9 @@ A pack with this folder structure:
 ```
 Pack/
 ├─ cgpack.json
+├─ icon.png
 ├─ pattern1.cgp
-├─ pattern2.cgp
-└─ icon.png
+└─ pattern2.cgp
 ```
 
 Could have the following as the contents of its `cgpack.json` file:
